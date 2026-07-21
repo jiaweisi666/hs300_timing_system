@@ -1,0 +1,4 @@
+breakout_window,score,cumulative_return,max_drawdown,trade_count
+30,-0.175113,-0.105817,-0.279058,21
+20,-0.192654,-0.124703,-0.29458,25
+10,-0.200946,-0.133585,-0.301987,35

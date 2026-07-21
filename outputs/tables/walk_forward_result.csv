@@ -1,0 +1,2 @@
+train_start_date,train_end_date,valid_start_date,valid_end_date,valid_score,valid_drawdown,best_param
+2018-07-02,2020-03-06,2020-03-09,2020-09-02,-0.178538,-0.419007,"{'breakout_window': 30.0, 'score': -0.17753, 'cumulative_return': -0.108281, 'max_drawdown': -0.281404, 'trade_count': 12.0}"
